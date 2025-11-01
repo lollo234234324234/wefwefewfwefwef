@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scacchi contro Computer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>♟️ Scacchi contro Computer</h1>
+
+  <div id="game-container">
+    <div id="board-wrapper">
+      <canvas id="arrows"></canvas>
+      <div id="chessboard"></div>
+    </div>
+
+    <div id="sidebar">
+      <h3>Difficoltà</h3>
+      <select id="difficulty">
+        <option value="1">Facile</option>
+        <option value="5">Medio</option>
+        <option value="10">Difficile</option>
+        <option value="15">Impossibile (Stockfish)</option>
+      </select>
+
+      <p id="status">Caricamento motore IA...</p>
+      <button id="reset">🔁 Nuova Partita</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
